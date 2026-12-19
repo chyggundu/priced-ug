@@ -3,7 +3,8 @@
     "allow": [
       "Bash(xcrun simctl *)",
       "Bash(lsof -iTCP:8081 -sTCP:LISTEN -n)",
-      "Bash(java -version)"
+      "Bash(java -version)",
+      "mcp__supabase__apply_migration"
     ]
   },
   "enabledMcpjsonServers": [

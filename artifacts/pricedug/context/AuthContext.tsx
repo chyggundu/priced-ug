@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useEffect } from "react";
+import { Platform } from "react-native";
 import { useAuth, useUser } from "@clerk/expo";
 import { setSupabaseTokenGetter } from "@/lib/supabase";
 
@@ -35,7 +36,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     setSupabaseTokenGetter(() => getToken());
   }, [getToken]);
 
-  const isAdmin = !!user?.emailAddresses.some(
+  // The iOS app has no account-specific features (App Store Guideline 5.6):
+  // every iOS user gets the same app, and admins moderate from the website.
+  const isAdmin = Platform.OS !== "ios" && !!user?.emailAddresses.some(
     (email) =>
       ADMIN_EMAILS.includes(email.emailAddress.toLowerCase()) &&
       email.verification?.status === "verified",

@@ -16,7 +16,7 @@
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.pricedug.mobile",
-      "buildNumber": "21"
+      "buildNumber": "22"
     },
     "android": {
       "package": "com.pricedug.mobile",

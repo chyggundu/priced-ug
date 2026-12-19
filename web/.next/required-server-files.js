@@ -105,7 +105,7 @@ self.__SERVER_FILES_MANIFEST={
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "/Users/macbookm1/Desktop/priced-ug/web",
+    "outputFileTracingRoot": "/Users/macbookm1/Desktop/priced-ug",
     "cacheComponents": false,
     "cacheLife": {
       "default": {
@@ -305,12 +305,12 @@ self.__SERVER_FILES_MANIFEST={
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
     "turbopack": {
-      "root": "/Users/macbookm1/Desktop/priced-ug/web"
+      "root": "/Users/macbookm1/Desktop/priced-ug"
     },
     "distDirRoot": ".next"
   },
   "appDir": "/Users/macbookm1/Desktop/priced-ug/web",
-  "relativeAppDir": "",
+  "relativeAppDir": "web",
   "files": [
     ".next/package.json",
     ".next/routes-manifest.json",
